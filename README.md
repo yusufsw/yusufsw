@@ -28,7 +28,7 @@ Veritabanı yönetimi, backend geliştirme ve yazılım mimarisi konularına ilg
 ---
 
 ### 📊 GitHub İstatistikleri
-![Yusuf's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yusufsw&show_icons=true&theme=tokyonight)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yusufsw&layout=compact&theme=tokyonight)
 
 ---
