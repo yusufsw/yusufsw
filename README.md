@@ -1,12 +1,12 @@
-# 👋 Merhaba, ben Yusuf Talha Erdoğmuş  
+# 👋 Hi, I'm Yusuf 
 
-💻 **Yazılım Mühendisiyim**  
-.NET, ASP.NET Core ve Entity Framework teknolojileriyle web uygulamaları geliştiriyorum.  
-Veritabanı yönetimi, backend geliştirme ve yazılım mimarisi konularına ilgi duyuyorum.  
+💻 **Software Engineer**  
+I develop web applications using .NET, ASP.NET Core, and Entity Framework technologies.  
+I'm interested in backend development, database management, and software architecture.  
 
 ---
 
-### 🧰 Kullandığım Teknolojiler
+### 🧰 Technologies I Use
 ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-5C2D91?logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?logo=dotnet&logoColor=white)
@@ -19,21 +19,20 @@ Veritabanı yönetimi, backend geliştirme ve yazılım mimarisi konularına ilg
 
 ---
 
-### 🧠 İlgi Alanlarım
-- Backend geliştirme (.NET Core, RESTful API)
-- Veritabanı tasarımı ve optimizasyonu (MS SQL, Firebase)
-- Machine Learning projelerinde veri hazırlığı ve model deploy süreçleri  
-- SOLID prensiplerine uygun temiz kod yazımı  
+### 🧠 Interests
+- Backend development (.NET Core, RESTful APIs)  
+- Database design and optimization (MS SQL, Firebase)  
+- Data preparation and model deployment in machine learning projects  
+- Writing clean code that follows SOLID principles  
 
 ---
 
-### 📊 GitHub İstatistikleri
-
+### 📊 GitHub Stats
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yusufsw&layout=compact&theme=tokyonight)
 
 ---
 
-### 🌐 Bana Ulaşın
-📫 **E-posta:** yusuftalhaerdogmus1@gmail.com  
+### 🌐 Contact Me
+📫 **Email:** yusuftalhaerdogmus1@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/yusuf-talha-erdogmus/)  
 🐙 [GitHub](https://github.com/yusufsw)
