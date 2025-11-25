@@ -23,13 +23,8 @@ I'm interested in backend development, database management, and software archite
 - Backend development (.NET Core, RESTful APIs)  
 - Database design and optimization (MS SQL, Firebase)  
 - Data preparation and model deployment in machine learning projects  
-- Writing clean code that follows SOLID principles  
-
----
-
-### 📊 GitHub Stats
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yusufsw&layout=compact&theme=tokyonight)
-
+- Writing clean code that follows SOLID principles
+  
 ---
 
 ### 🌐 Contact Me
